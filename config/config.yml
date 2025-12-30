@@ -1,0 +1,14 @@
+model_name: "sentence-transformers/all-MiniLM-L6-v2"
+device: "cpu"
+
+data:
+  dataset_url: "https://raw.githubusercontent.com/zygmuntz/goodbooks-10k/master/books.csv"
+  raw_path: "data/books.csv"
+  processed_path: "data/books_processed.pkl"
+
+index:
+  embeddings_path: "data/embeddings.npy"
+  file_path: "data/faiss.index"
+  metadata_path: "data/metadata.pkl"
+  nlist: 100  # Number of clusters
+  nprobe: 10  # Number of clusters to visit during search
