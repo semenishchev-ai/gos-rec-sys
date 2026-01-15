@@ -1,14 +1,13 @@
-model_name: "sentence-transformers/all-MiniLM-L6-v2"
+model_name: "sergeyzh/rubert-mini-uncased"
 device: "cpu"
 
 data:
-  dataset_url: "https://raw.githubusercontent.com/zygmuntz/goodbooks-10k/master/books.csv"
-  raw_path: "data/books.csv"
+  dataset_url: "https://github.com/scostap/goodreads_bbe_dataset/blob/main/Best_Books_Ever_dataset/books_1.Best_Books_Ever.csv?raw=true"
+  raw_path: "data/books_bbe.csv"
   processed_path: "data/books_processed.pkl"
 
 index:
   embeddings_path: "data/embeddings.npy"
   file_path: "data/faiss.index"
+  bm25_path: "data/bm25.pkl"
   metadata_path: "data/metadata.pkl"
-  nlist: 100  # Number of clusters
-  nprobe: 10  # Number of clusters to visit during search

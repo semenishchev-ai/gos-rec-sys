@@ -4,3 +4,7 @@ pyyaml
 requests
 sentence-transformers
 faiss-cpu
+scikit-learn
+matplotlib
+streamlit
+rank_bm25
